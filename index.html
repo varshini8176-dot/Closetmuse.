@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleAI - Your Personal Fashion Stylist</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>StyleAI - AI Fashion Stylist</h1>
+  <div>
+    <h2>Sign Up</h2>
+    <input id="signupUsername" placeholder="Username">
+    <input id="signupPassword" type="password" placeholder="Password">
+    <button onclick="signupUser()">Sign Up</button>
+  </div>
+  <div>
+    <h2>Login</h2>
+    <input id="loginUsername" placeholder="Username">
+    <input id="loginPassword" type="password" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+  </div>
+  <div>
+    <h2>Upload Image</h2>
+    <input type="file" id="fileInput" accept="image/*">
+    <button onclick="analyzeStyle()">Analyze Style</button>
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
